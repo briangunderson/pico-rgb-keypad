@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where mpremote)",
+      "Bash(where rshell)",
+      "Bash(where ampy)",
+      "Bash(where thonny)",
+      "Bash(pip show mpremote)",
+      "Bash(python -c \"import serial; print\\(''pyserial available''\\)\")"
+    ]
+  }
+}
